@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.label-logo{
+    margin-right: 50px;
+    color: #f5c16c;
+}
+
+.navbar{
+    width: 100;
+    height: 80px;
+    background-color: #685444;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: #ffff;
+    margin-right: 20px;
+    border: 2px solid #f5c16c;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.hero-section{
+    width: 100%;
+    height: 500px;
+    background-color: #c8742f;
+    text-align: center;
+    padding-top: 120px;
+    color: #ffff;
+}
+
+.see-our-menu-btn{
+    color: white;
+    text-decoration: none;
+    background-color: #685444;
+    padding: 10px 12px;
+    border: 4px solid #ffff;
+    border-radius: 20px;
+    font-size: 22px;
+}
+
+.about-us-section{
+    text-align: center;
+    background-color: #fffaf3;
+    padding-top: 40px;
+}
+
+.menu-section{
+    width: 100%;
+    height: 800px;
+    background-color: #f5c16c;
+    text-align: center;
+}
+
+.menu-box{
+    display: inline-block;
+    width: 280px;
+    height:280px;
+    background-color: white;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    padding-top: 30px;
+    border-radius: 20px;
+}
+
+.menu-box-icon{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #f5c16c;
+    font-size: 40px;
+    display: inline-block;
+}
+
+.menu-box-description{
+    margin-bottom: 20px;
+}
+
+.menu-box-btn{
+    width: 80px;
+    height: 30px;
+    background-color: #6B5444;
+    border: none;
+}
+
+.footer-section{
+    width: 100%;
+    height: 80px;
+    background-color:#c8742f ;
+}
